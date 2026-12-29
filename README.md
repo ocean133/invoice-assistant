@@ -21,3 +21,13 @@ Valid invoices enter Pending; incomplete invoices enter Needs review and cannot 
 
 ## Limitations
 This is a local demonstration, not a production finance system. Extraction supports labeled text PDFs, not OCR or arbitrary layouts. No AI model, authentication, CSRF protection, duplicate detection, or correction workflow is implemented. Use synthetic invoices only. No deployment or accuracy benchmark is claimed.
+## Application Demo
+
+![Invoice Assistant Dashboard](demo.png)
+
+The dashboard demonstrates PDF invoice extraction,
+structured data review, and approval and rejection workflows.
+
+## Testing
+
+All three automated pytest tests passed locally.
